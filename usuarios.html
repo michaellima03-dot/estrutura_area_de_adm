@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usuários - Área de Administração</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #1f3c88;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background: #162d66;
+      padding: 12px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      background: #1f3c88;
+      padding: 10px 14px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    nav ul li a:hover {
+      background: #0f1f4d;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .topo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      color: white;
+      display: inline-block;
+    }
+
+    .btn-novo {
+      background: #198754;
+    }
+
+    .btn-editar {
+      background: #f0ad4e;
+    }
+
+    .btn-apagar {
+      background: #d9534f;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #1f3c88;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    footer {
+      background: #1f3c88;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #ffd966;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Área de Administração</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Login</a></li>
+      <li><a href="temas.html">Temas</a></li>
+      <li><a href="tema-form.html">Cadastrar Tema</a></li>
+      <li><a href="usuarios.html">Usuários</a></li>
+      <li><a href="usuario-form.html">Cadastrar Usuário</a></li>
+      <li><a href="publica.html">Página Inicial</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="topo">
+      <h2>Lista de Usuários</h2>
+      <a href="usuario-form.html" class="btn btn-novo">Novo Usuário</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nome</th>
+          <th>E-mail</th>
+          <th>Perfil</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Maria Silva</td>
+          <td>maria@email.com</td>
+          <td>Administrador</td>
+          <td>
+            <a href="usuario-form.html" class="btn btn-editar">Editar</a>
+            <a href="#" class="btn btn-apagar">Apagar</a>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>João Souza</td>
+          <td>joao@email.com</td>
+          <td>Editor</td>
+          <td>
+            <a href="usuario-form.html" class="btn btn-editar">Editar</a>
+            <a href="#" class="btn btn-apagar">Apagar</a>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Ana Costa</td>
+          <td>ana@email.com</td>
+          <td>Usuário</td>
+          <td>
+            <a href="usuario-form.html" class="btn btn-editar">Editar</a>
+            <a href="#" class="btn btn-apagar">Apagar</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>Desenvolvido por Michael Fernandes de Lima - <a href="autor.html">Sobre o autor</a></p>
+  </footer>
+</body>
+</html>
